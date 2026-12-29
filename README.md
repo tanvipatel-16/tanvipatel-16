@@ -10,7 +10,6 @@ BSc Artificial Intelligence student at St. Xavier's College, Ahmedabad (expected
 |---|---|
 | [ORDEXA](https://ordexa.creativeinfo.store) | A calm notes and task planner with Google sign-in and private user data. React, Node.js, Express, Prisma, PostgreSQL. |
 | [CookedGPT](https://cookedgpt.creativeinfo.store) | An LLM-powered app with prompt-designed personalities and adjustable intensity. Python, Flask, Groq API. |
-| [Portfolio](https://tanvi.creativeinfo.store) | My portfolio with live demos of both products and my resume. |
 
 ## Skills
 
